@@ -1,6 +1,6 @@
 [首页]:http://
 [隧道加密]:https://github.com/FxPool/fxminerproxy_doc_cn/wiki/%E9%9A%A7%E9%81%93%E5%8A%A0%E5%AF%86
-[纯转发]:http://
+[纯转发]:https://github.com/FxPool/fxminerproxy_doc_cn/wiki/%E7%BA%AF%E8%BD%AC%E5%8F%91
 [运行日志]:http://
 [客户端]:http://
 [通知]:http://
