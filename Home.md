@@ -2,7 +2,7 @@
 [隧道加密]:https://github.com/FxPool/fxminerproxy_doc_cn/wiki/%E9%9A%A7%E9%81%93%E5%8A%A0%E5%AF%86
 [纯转发]:https://github.com/FxPool/fxminerproxy_doc_cn/wiki/%E7%BA%AF%E8%BD%AC%E5%8F%91
 [运行日志]:https://github.com/FxPool/fxminerproxy_doc_cn/wiki/%E8%BF%90%E8%A1%8C%E6%97%A5%E5%BF%97
-[客户端]:http://
+[客户端]:https://github.com/FxPool/fxminerproxy_doc_cn/wiki/%E5%AE%A2%E6%88%B7%E7%AB%AF
 [通知]:http://
 [设置]:http://
 [端口表]:http://
